@@ -39,7 +39,7 @@ From WebRTC video and audio to WebSocket signaling, chat, authentication, and pe
 
 `FastAPI` · `WebRTC` · `WebSockets` · `SQLite`
 
-🌐 [**Try Meetly →**](https://meetly.ujjawalcodes.site/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/Meetly)
+🌐 [**Try Meetly →**](https://meetly.shin0bix.dev/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/Meetly)
 
 ---
 
@@ -51,7 +51,7 @@ Shorty explores the systems behind a modern link service—custom aliases, prote
 
 `FastAPI` · `React` · `Redis` · `SQLite`
 
-🌐 [**Try Shorty →**](https://shorty.ujjawalcodes.site/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/Shorty)
+🌐 [**Try Shorty →**](https://shorty.shin0bix.dev/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/Shorty)
 
 ---
 
@@ -61,9 +61,21 @@ Shorty explores the systems behind a modern link service—custom aliases, prote
 
 Secure file management, authentication, sharing, subscription plans, and storage tracking—all connected through a full-stack application.
 
-`FastAPI` · `React` · `SQLAlchemy` · `SQLite`
+`FastAPI` · `Vanilla JS` · `SQLAlchemy` · `SQLite`
 
-🌐 [**Try StoriX →**](https://files.ujjawalcodes.site/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/StoriX)
+🌐 [**Try StoriX →**](https://files.shin0bix.dev/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/StoriX)
+
+---
+
+### 🔐 CipherPad
+
+**Private notes that never leave your browser unencrypted.**
+
+A zero-knowledge encrypted notes workspace with client-side AES-256-GCM encryption, Markdown/Obsidian-style editing, Mermaid diagrams, PDF export, and a built-in AI assistant.
+
+`React` · `Vite` · `Express` · `SQLite`
+
+🌐 [**Try CipherPad →**](https://vault.shin0bix.dev/) &nbsp;&nbsp; 💻 [**Explore the code →**](https://github.com/shin0biX/ciphertext)
 
 <br/>
 
